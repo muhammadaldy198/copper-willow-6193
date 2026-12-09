@@ -13,7 +13,7 @@ python3 main.py
 python3 -m pytest test_main.py -v
 ```
 
-The program writes the sentence to /output/entry.txt (override with the OUTPUT_PATH environment variable for local testing). Output is 157 characters, one sentence, UTF-8.
+The program writes the sentence to /output/entry.txt (override with the OUTPUT_PATH environment variable for local testing). The output is 157 characters, a single sentence, in UTF-8, and identical on every run.
 
 ---
 
